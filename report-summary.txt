@@ -1,0 +1,16 @@
+TL;DR of the results (5–7 bullet points)
+- A/B test of new recommendation system UI for EU users failed to achieve expected ≥10% conversion uplift at any funnel stage
+- Test group (B) showed lower conversion rates than control (A): -8.31% at product_cart, -11.44% at purchase
+- No statistically significant differences between groups (all p-values > 0.05)
+- Sample: 8,959 EU users, 51,848 events over 14 days (Dec 7-21, 2020)
+- External factor: Pre-Christmas shopping surge may have influenced results
+- Anomalies: 'Buy Now' feature usage suggests preference for direct purchases
+- Recommendation: Re-test UI outside holiday periods with improved methodology
+
+Resume bullets only
+- Led A/B test analysis for new recommendation system UI targeting 9,000+ EU users, evaluating conversion funnel improvements using statistical hypothesis testing
+- Applied data preprocessing techniques including user filtering, data merging, and quality checks to ensure valid test results from 50,000+ events
+- Identified test failure and provided actionable recommendations, including seasonal factor considerations and alternative UI testing strategies
+
+Final verdict: Did the Test outperform Control by ≥10% at each step?
+FAIL - Test group did not achieve ≥10% uplift at any funnel stage; conversions were actually lower than control.

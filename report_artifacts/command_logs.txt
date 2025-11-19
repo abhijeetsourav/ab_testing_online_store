@@ -1,0 +1,19 @@
+Command logs for A/B Testing Report Generation
+
+1. python -c "import pandas as pd; df = pd.read_csv('datasets/final_ab_participants_us.csv'); print(df.head(10)); print(df.dtypes)"
+   - Output: Displayed first 10 rows and data types of participants dataset
+
+2. python -c "import pandas as pd; df = pd.read_csv('datasets/final_ab_events_us.csv', nrows=0); print('Columns:', df.columns.tolist())"
+   - Output: Listed column names for events dataset
+
+3. python -c "import pandas as pd; df = pd.read_csv('datasets/final_ab_new_users_us.csv', nrows=0); print('Columns:', df.columns.tolist())"
+   - Output: Listed column names for new users dataset
+
+4. python -c "import pandas as pd; df = pd.read_csv('datasets/ab_project_marketing_events_us.csv', nrows=0); print('Columns:', df.columns.tolist())"
+   - Output: Listed column names for marketing events dataset
+
+5. python -c "import pandas as pd; df = pd.read_csv('datasets/final_ab_participants_us.csv'); print('Participants shape:', df.shape); print('Unique users:', df.user_id.nunique()); print('Groups:', df.group.value_counts())"
+   - Output: Summary statistics for participants dataset
+
+6. mkdir report_artifacts
+   - Created artifacts directory

@@ -1,0 +1,4 @@
+Funnel Stage,Group A (Control),Group B (Test),Uplift
+product_page,100.00%,100.00%,0.00%
+product_cart,30.57%,28.03%,-8.31%
+purchase,31.98%,28.32%,-11.44%
